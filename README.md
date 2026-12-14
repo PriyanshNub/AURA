@@ -43,7 +43,3 @@ Try `tests/fixtures/sample.json`.
 
 - [ARCHITECTURE.md](ARCHITECTURE.md): how a request flows through the system, and why
 - [BUGS.md](BUGS.md): known limitations
-
-## Credits
-
-A team project by Priyansh Sharaf and [Aryan Pendke](https://github.com/AryanPendke).
