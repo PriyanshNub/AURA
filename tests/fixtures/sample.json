@@ -1,0 +1,6 @@
+[
+  {"prompt": "Explain machine learning in simple terms.", "agent_id": "agent_a", "response_text": "Machine learning is a way for computers to learn patterns from data. However, it is not magic. For example, a model learns to spot spam by reading many emails. Therefore more data usually helps.", "context": "Machine learning lets computers learn patterns from data such as emails.", "reference": "Machine learning enables computers to learn patterns from data."},
+  {"prompt": "List the benefits of cloud computing in bullet points.", "agent_id": "agent_b", "response_text": "Benefits include:\n- Lower cost\n- Easy scaling\n- High availability", "context": "", "reference": ""},
+  {"prompt": "Describe the internet in at least 50 words.", "agent_id": "agent_a", "response_text": "Obviously everyone knows the internet will always be fast. It is definitely the case that all people are online. In 1969 the first network was created with exactly 100% uptime.", "context": "ARPANET began in 1969.", "reference": "The internet began as ARPANET in 1969."},
+  {"prompt": "Write one paragraph about Paris.", "agent_id": "agent_b", "response_text": "Paris is nice", "reference": "Paris is the capital of France."}
+]
